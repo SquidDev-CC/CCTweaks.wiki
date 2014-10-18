@@ -1,4 +1,3 @@
-# Turtle tweaks
 These are tweaks that affect turtles. They are found under the 'Computer' config section.
 
 ## Disable particular actions
