@@ -39,6 +39,7 @@ computer {
 
     # Amount of flux required for one refuel point
     I:"Flux refuel amount"=100
+}
 ```
 
 You may wish to fine-tune the flux amount depending on difficulty wanted.
