@@ -53,7 +53,8 @@ This functions identically to a normal wireless bridge.
 ```cfg
 network {
     wirelessbridge {
-        # Wireless bridges will still function as before, though you will not be able to craft them.
+        # Wireless bridges will still function as before, 
+        # though you will not be able to craft them.
         B:crafting=true
         B:enabled=true
 
