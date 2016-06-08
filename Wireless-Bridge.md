@@ -1,12 +1,9 @@
-Now you're talking! The Wireless Bridge allows you
-to bind multiple wired networks together across infinite distances,
+The Wireless Bridge allows you to bind multiple wired networks together across infinite distances,
 even spanning worlds.
 
 Firstly place your bridge on a cable, then you'll need to get a
 Data Cards to bind two bridges together, but make sure
 they're both chunk-loaded.
-
-***
 
 These devices also work on turtles, though you must use the
 `bindFromCard` method.
