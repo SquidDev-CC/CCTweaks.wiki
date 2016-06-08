@@ -18,7 +18,7 @@ Lua's [`debug` API](https://www.lua.org/manual/5.1/manual.html#5.9) provides use
 
 ```cfg
 apis {
-    B:debug=true
+    B:debug=true # Enable the debug API
 }
 ```
 ## LuaJC
@@ -27,7 +27,7 @@ The LuaJC compiler compiles Lua code to Java bytecode. This produces a 2x perfor
 ```cfg
 computer {
     B:luaJC=true
-    B:luaJCVerify=true
+    B:luaJCVerify=true # Produce more informative error messages in the log
 }
 ```
 
@@ -47,7 +47,7 @@ You can enable this with the `timeoutError` option.
 ```cfg
 computer {
     B:cobalt=true
-    B:timeoutError=true
+    B:timeoutError=true # Fancier timeout error
 }
 ```
 
