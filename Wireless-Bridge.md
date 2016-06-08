@@ -46,3 +46,22 @@ You can upgrade a pocket computer with a wireless bridge. You can bind pocket co
 If multipart support is enabled there is a multipart version of the wireless bridge available.
 
 ![](https://raw.githubusercontent.com/wiki/SquidDev-CC/CCTweaks/images/wirelessBridge.mini.png)
+
+This functions identically to a normal wireless bridge.
+
+## Configuration
+```cfg
+network {
+    wirelessbridge {
+        # Wireless bridges will still function as before, though you will not be able to craft them.
+        B:crafting=true
+        B:enabled=true
+
+        B:pocketEnabled=true
+        I:pocketId=331 # Only change this if you have a conflict
+
+        B:turtleEnabled=true
+        I:turtleId=331 # Only change this if you have a conflict
+    }
+}
+```
