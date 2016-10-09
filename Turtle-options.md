@@ -4,7 +4,7 @@ CCTweaks allows modifying various aspects of turtles.
 Some actions may not be wanted (such as `inspect`). You can disable them with the `tutle.disabledActions` config option. When calling these methods you will get an error message instead, informing you it has been blacklisted.
 
 ```cfg
-Turtle {
+turtle {
     S:disabledActions <
           inspect
      >
