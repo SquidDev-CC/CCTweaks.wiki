@@ -1,11 +1,11 @@
-These are tweaks that affect turtles. 
+CCTweaks allows modifying various aspects of turtles.
 
 ## Disable particular actions
-Some actions may not be wanted (such as `inspect`). You can disable them with the `Disabled turtle actions` config option:
+Some actions may not be wanted (such as `inspect`). You can disable them with the `tutle.disabledActions` config option. When calling these methods you will get an error message instead, informing you it has been blacklisted.
 
 ```cfg
-turtle{
-    S:"Disabled turtle actions" <
+Turtle {
+    S:disabledActions <
           inspect
      >
 }
@@ -29,12 +29,12 @@ The actions available are:
  - Turn
 
 ## Refuel sources
-CCTweaks allows refuling from Redstone Flux (RF) or IC2's EU batteries. By default one "refuel point" costs 25 EU or 100 RF.
+CCTweaks allows refuling from Redstone Flux (RF) or IC2's EU batteries. By default one "refuel point" costs 25 EU or 100 RF. You can set the value to 0 to disable refuelling from that source.
 
 ```
 turtle {
     I:fluxRefuelAmount=300
-    I:euRefuelAmount=0 # Set to 0 to disable
+    I:euRefuelAmount=100
 }
 ```
 
