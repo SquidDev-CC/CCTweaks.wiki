@@ -1,23 +1,26 @@
-The Wireless Bridge allows you to bind multiple wired networks together across infinite distances,
-even spanning worlds.
+The Wireless Bridge allows you to bind wired networks together across infinite distances, even spanning dimensions.
 
-![](https://raw.githubusercontent.com/wiki/SquidDev-CC/CCTweaks/images/bridge.crafting.png)
+![](images/wireless-bridge-craft.png "Crafting a wireless bridge")
 
-Wireless bridges can be placed next to a computer or attached directly to a network cable. **You do not need a modem to attach to them**.
+![](images/wireless-bridge-world.png "A wireless bridge in use")
+
+Wireless bridges can be placed next to a computer or attached directly to a network cable. **You do not need a modem to
+attach to them**.
 
 There are two ways to bind two wireless bridges together:
 
-#### 1. Data Card
-The data card can be used to transfer data between wireless bridges.
+#### Using the data card
+The data card can be used to transfer data between wireless bridges. You can shift+right-click on one modem to Load
+settings onto the card, and right-click on all subsequent bridges to bind the bridges together.
 
-![](https://raw.githubusercontent.com/wiki/SquidDev-CC/CCTweaks/images/dataCard.crafting.png)
+![](images/data-card.png "Crafting a data card")
 
-Shift-right-click one bridge and right-click the other. The two modems should now be bound. You can bind other modems by right-clicking them too.
+#### Wrap as a peripheral
+As well as providing conventional modem methods, the wireless bridge provides additional methods to allow binding them together.
+`.openRemote(channel:number)` will connect to that channel, and bind all bridges on that channel together.
 
-#### 2. Peripheral
-Wrap the bridge as a peripheral. As well as providing conventional modem methods you can use `.openRemote(<channel>)` to open a channel. All modems on with the same channel open will be bound to one another.
-
-You can only have one channel open at a time. If you need to close a channel you can use `.closeRemote()`. You can check if you have a channel open with `getOpenRemote()`.
+You can only have one channel open at a time. If you need to close a channel you can use `.closeRemote()`. You can check
+if you have a channel open with `getOpenRemote()`.
 
 ```lua
 local bridge = peripheral.wrap("left")
@@ -31,38 +34,37 @@ end
 ```
 
 ## Turtles
-Wireless bridges can be used as turtle upgrades. You can bind turtles using the `.openChannel` method as above or using data cards through specific methods.
+Wireless bridges can be used as turtle upgrades. You can bind turtles using the `.openRemote` method as above or using
+data cards through specific methods.
 
 The turtle upgrade provides 4 methods to bind to and from cards:
  - `bindFromCard`: Load a binding from the data card in the selected slot
  - `bindToCard`: Save a binding to the data card in the selected slot
- - `bindFromBlock`: Load a binding from a wireless bridge in world. You can specify a direction too ("forward", "up", "down"). 
+ - `bindFromBlock`: Load a binding from a wireless bridge in world. You can specify a direction too ("forward", "up", "down").
  - `bindToBlock`: Save a binding to a wireless bridge in world. You can specify a direction as above.
 
 ## Pocket computers
-You can upgrade a pocket computer with a wireless bridge. You can bind pocket computers using `.openChannel` or the `.bindFromCard` method as described above. The player's inventory will be searched until a data card is found.
+You can upgrade a pocket computer with a wireless bridge. You can bind pocket computers using `.openRemote` or the
+`.bindFromCard` method as described above. The player's inventory will be searched until a data card is found.
 
 ## Multipart
-If multipart support is enabled there is a multipart version of the wireless bridge available.
+There is also a multipart version of the wireless bridge. You can convert to and from this version by placing a bridge
+on its own in the crafting table.
 
-![](https://raw.githubusercontent.com/wiki/SquidDev-CC/CCTweaks/images/wirelessBridge.mini.png)
+![](images/wireless-bridge-convert.png)
 
-This functions identically to a normal wireless bridge.
+This functions identically to a normal wireless bridge. You can disable this multipart by setting
+`Integration.mcMultipart` to false. Note, this will also disable the [Wired modem](Modems.md) multipart.
 
 ## Configuration
-```cfg
-network {
-    wirelessbridge {
-        # Wireless bridges will still function as before, 
-        # though you will not be able to craft them.
-        B:crafting=true
-        B:enabled=true
+All configuration options exist within the `Network.WirelessBridge` category.
 
-        B:pocketEnabled=true
-        I:pocketId=331 # Only change this if you have a conflict
+ - `enabled=true`: Whether the wireless bridge is enabled. This does not remove the block from the game, but does
+   prevent it from functioning.
+ - `crafting=true`: Whether the wireless bridge can be crafted.
+ - `pocketEnabled=true`: Whether the pocket upgrade is enabled. Again, you will be able to craft pocket computer with a
+   bridge but it will function.
+ - `turtleEnabled=true`: Whether the turtle upgrade is enabled. Again, you will be able to equip it but it won't do anything.
 
-        B:turtleEnabled=true
-        I:turtleId=331 # Only change this if you have a conflict
-    }
-}
-```
+There also exist options to configure the IDs of the pocket and turtle upgrades, though those only exist for legacy reasons
+and will be removed in the future.

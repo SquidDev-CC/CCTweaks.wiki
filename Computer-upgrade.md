@@ -1,24 +1,21 @@
-Upgrade your boring old normal computer to an advanced computer without loosing any of your files!
+The computer upgrade allows you to upgrade your boring old normal computer to an advanced computer without loosing
+any of your files! You can craft any normal computer, turtle or pocket computer with a crafting upgrade and it will
+convert into the advanced equivalent. You can also shift-click a computer or turtle in world in order to upgrade it.
 
-You can upgrade any computer with a Computer Upgrade. This is crafted with 7 gold ingots and 2 stone.
+Be warned, upgrading turtles requires an additional 7 ingots as both the chassis and computer case must be upgrades.
 
-![](https://raw.githubusercontent.com/wiki/SquidDev-CC/CCTweaks/images/computerUpgrade.crafting.png)
+## Crafting
+![](images/computer-upgrade.png "Crafting a computer upgrade")
 
-In order to upgrade a normal computer you can either shift-right click it in world or craft it with an upgrade.
+Then craft with the desired item
 
-![](https://raw.githubusercontent.com/wiki/SquidDev-CC/CCTweaks/images/computerUpgrade.upgrade.png)
+![](images/computer-upgrade-computer.png "Upgrading a computer")
+![](images/computer-upgrade-turtle.png "Upgrading a turtle")
+![](images/computer-upgrade-pocket.png "Upgrading a pocket computer")
 
-Turtles can be upgraded similarly, but require an additional 7 gold. This must either be your inventory when shift-right clicking or in the crafting grid when crafting.
+## Configuration
+All configuration options for the computer upgrade exist within the `Computer` category.
 
-![](https://raw.githubusercontent.com/wiki/SquidDev-CC/CCTweaks/images/computerUpgrade.turtle.png)
-
-Pocket computers can also be crafted with an upgrade to upgrade them.
-
-You can disable computer upgrades in the config:
-```cfg
-computer {
-    B:computerUpgradeEnabled=true
-    # It will still function correctly but users will be unable to craft it.
-    B:computerUpgradeCrafting=false
-}
-```
+ - `computerUpgradeEnabled=true`: Whether the computer upgrade is enabled. When disabled, this does not remove the item,
+   just prevents it from working.
+ - `computerUpgradeCrafting=true`: Allows you to enable or disable the crafting of computer upgrades.
