@@ -18,11 +18,6 @@ These light levels can be changed with the `Misc.monitorLight` and `Misc.advance
 
 ![](images/monitor-light.png "A monitor giving off light")
 
-## Pocket ender modem
-ComputerCraft provides a wireless varient of pocket computers, but no ender modem varient. Whilst there is limited use
-of such a computer, CCTweaks provides a pocket upgrade for it anyway. This can be disabled by setting
-`Misc.pocketEnderModem` to false.
-
 
 [1]: https://github.com/SquidDev-CC/CCTweaks-Lua/wiki/Configuring-computers "Configuring computers"
 [2]: https://www.spongepowered.org/ "The SpongePowered webiste"
