@@ -11,13 +11,5 @@ You can enable this suspending of computers by setting `Computer.suspendInactive
 
 \* Enabled through `tileentity-activation` in `global.conf`.
 
-## Monitor light levels
-CCTweaks adds the option for monitors and advanced monitors to give off light. There isn't much more to say than this.
-These light levels can be changed with the `Misc.monitorLight` and `Misc.advancedMonitorLight` options, setting them to
-0 to disable.
-
-![](images/monitor-light.png "A monitor giving off light")
-
-
 [1]: https://github.com/SquidDev-CC/CCTweaks-Lua/wiki/Configuring-computers "Configuring computers"
 [2]: https://www.spongepowered.org/ "The SpongePowered webiste"
